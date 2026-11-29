@@ -129,6 +129,120 @@
   },
   "frase_acerto_3": {
    "texto": "Você conseguiu!"
+  },
+  "frase_acerto_4": {
+   "texto": "Que lindo!"
+  },
+  "frase_quase": {
+   "texto": "Quase! Escute de novo e tente outra vez."
+  },
+  "frase_rodada_fim": {
+   "texto": "Parabéns!"
+  },
+  "frase_recompensa_estrela": {
+   "texto": "Parabéns!"
+  },
+  "frase_recompensa_concha": {
+   "texto": "Parabéns!"
+  },
+  "frase_recompensa_chifre": {
+   "texto": "Parabéns!"
+  },
+  "frase_letra_dominada": {
+   "texto": "Você conseguiu!"
+  },
+  "frase_colecao": {
+   "texto": "Olha tudo o que você juntou!"
+  },
+  "frase_despedida": {
+   "texto": "Tchau tchau! Você brincou muito bem hoje. Até amanhã!"
+  },
+  "frase_ouca_nome_som": {
+   "texto": "Ouça o nome e o som da letra."
+  },
+  "frase_casinhas_instrucao": {
+   "texto": "Arraste as letras para as casinhas e escute o som que elas fazem juntas."
+  },
+  "frase_casinhas_monte": {
+   "texto": "Monte este som:"
+  },
+  "frase_casinhas_palavra": {
+   "texto": "Monte a palavra:"
+  },
+  "nome_a": {
+   "texto": "á"
+  },
+  "nome_e": {
+   "texto": "é"
+  },
+  "nome_i": {
+   "texto": "i"
+  },
+  "nome_o": {
+   "texto": "ó"
+  },
+  "nome_u": {
+   "texto": "u"
+  },
+  "nome_m": {
+   "texto": "eme"
+  },
+  "nome_p": {
+   "texto": "pê"
+  },
+  "nome_b": {
+   "texto": "bê"
+  },
+  "nome_t": {
+   "texto": "tê"
+  },
+  "nome_f": {
+   "texto": "efe"
+  },
+  "nome_v": {
+   "texto": "vê"
+  },
+  "nome_s": {
+   "texto": "esse"
+  },
+  "nome_l": {
+   "texto": "ele"
+  },
+  "nome_n": {
+   "texto": "ene"
+  },
+  "nome_d": {
+   "texto": "dê"
+  },
+  "nome_c": {
+   "texto": "cê"
+  },
+  "nome_g": {
+   "texto": "gê"
+  },
+  "nome_j": {
+   "texto": "jota"
+  },
+  "nome_z": {
+   "texto": "zê"
+  },
+  "nome_r": {
+   "texto": "erre"
+  },
+  "nome_h": {
+   "texto": "agá"
+  },
+  "nome_q": {
+   "texto": "quê"
+  },
+  "nome_w": {
+   "texto": "dáblio"
+  },
+  "nome_x": {
+   "texto": "xis"
+  },
+  "nome_y": {
+   "texto": "ípsilon"
   }
  }
 }

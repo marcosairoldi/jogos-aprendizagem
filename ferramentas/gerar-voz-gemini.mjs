@@ -36,7 +36,7 @@ const FEMININAS = ['Kore', 'Leda', 'Aoede', 'Zephyr', 'Callirrhoe', 'Autonoe', '
 
 const BASE = 'Fale em português do Brasil, com voz feminina alegre, carinhosa e clara, devagar, para uma criança de 5 anos.';
 const ESTILO = `${BASE} Leia exatamente o texto, sem acrescentar nada:`;
-const ESTILO_LOTE = `${BASE} Leia a lista abaixo, um item por vez, exatamente como está escrito, com uma pausa longa de um segundo e meio entre um item e outro. Não leia os números nem os pontos, não acrescente nada:`;
+const ESTILO_LOTE = `${BASE} Leia a lista abaixo devagar, um item por linha, exatamente como está escrito, fazendo uma pausa longa entre um item e outro. Não acrescente nada:`;
 const NOMES_EXTRA = { h: 'agá', k: 'cá', q: 'quê', w: 'dáblio', x: 'xis', y: 'ípsilon' };
 // Sons isolados. Contínuos: a voz lê o som alongado. Oclusivos: a voz lê a sílaba com A e o áudio é
 // cortado no começo da vogal (fica só o estalo). Tudo é conferido por análise (msDeVogal).
@@ -175,25 +175,28 @@ async function gerarUm(item, voz, estilo, reg) {
   console.log('ok', item.id);
 }
 
-/** Um pedido para vários itens curtos; corta nos silêncios. Se a contagem não bater, gera um a um. */
+/** Um pedido para vários itens curtos; corta nos vales de energia entre eles (ferramentas/dividir-lote.py).
+ *  Se o corte não fechar, tenta de novo com metade do lote; com 1 item, gera sozinho. */
 async function gerarLote(itens, voz, reg) {
-  const texto = itens.map((i, n) => `${n + 1}. ${i.texto}.`).join('\n');
+  if (itens.length === 1) return gerarUm(itens[0], voz, ESTILO, reg);
+  const texto = itens.map((i) => `${i.texto}...`).join('\n');
   let audio;
   try { audio = await pedirAudio(texto, voz, ESTILO_LOTE); } catch (e) {
     if (!(e instanceof SemAudio)) throw e;
-    for (const i of itens) await gerarUm(i, voz, ESTILO, reg);
+    audio = null;
+  }
+  let cortes = null;
+  if (audio) {
+    const r = execFileSync('python3', [join(raiz, 'ferramentas/dividir-lote.py'), audio.pcm, audio.taxa, String(itens.length)]).toString().trim();
+    if (!r.startsWith('ERRO')) cortes = r.split(' ').map(Number);
+    else console.log(`lote com ${itens.length} itens não dividiu (${r}): tenta em metades`);
+  }
+  if (!cortes) {
+    const meio = Math.ceil(itens.length / 2);
+    await gerarLote(itens.slice(0, meio), voz, reg);
+    await gerarLote(itens.slice(meio), voz, reg);
     return;
   }
-  const total = duracao(audio);
-  // silêncios internos (ignora os das pontas) e, se sobrarem, fica com os mais longos
-  let sil = silencios(audio).filter((s) => s.ini > 0.05 && s.fim < total - 0.05);
-  if (sil.length > itens.length - 1) sil = sil.sort((a, b) => (b.fim - b.ini) - (a.fim - a.ini)).slice(0, itens.length - 1).sort((a, b) => a.ini - b.ini);
-  if (sil.length !== itens.length - 1) {
-    console.log(`lote com ${itens.length} itens veio com ${sil.length + 1} trechos: refaz um a um`);
-    for (const i of itens) await gerarUm(i, voz, ESTILO, reg);
-    return;
-  }
-  const cortes = [0, ...sil.map((s) => (s.ini + s.fim) / 2), total];
   itens.forEach((i, n) => {
     finalizar(audio, join(DESTINO, `${i.id}.mp3`), cortes[n], cortes[n + 1]);
     reg.itens[i.id] = { texto: i.texto, lote: true };
