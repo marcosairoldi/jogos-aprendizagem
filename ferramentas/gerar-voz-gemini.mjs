@@ -25,7 +25,7 @@ const DESTINO = join(raiz, 'assets/audio/voz');
 const REGISTRO = join(DESTINO, 'voz.json');
 const TMP = join(raiz, '.tmp-voz');
 const PAUSA = Number(process.env.PAUSA_MS || 6500); // respeita o limite de pedidos por minuto
-const LOTE = 12;
+const LOTE = 6;
 // Sopros e estalos sem voz (S, F, C) soam iguais em qualquer voz: fica o arquivo anterior.
 // L, N e J: o modelo insiste em pôr vogal; são tratados à parte (comando candidatos) e escolhidos de ouvido.
 const MANTER = new Set(['s', 'f', 'c']);

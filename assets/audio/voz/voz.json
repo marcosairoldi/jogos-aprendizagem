@@ -243,6 +243,33 @@
   },
   "nome_y": {
    "texto": "ípsilon"
+  },
+  "nome_k": {
+   "texto": "cá"
+  },
+  "sil_ma": {
+   "texto": "má",
+   "lote": true
+  },
+  "sil_me": {
+   "texto": "mê",
+   "lote": true
+  },
+  "sil_mi": {
+   "texto": "mí",
+   "lote": true
+  },
+  "sil_mo": {
+   "texto": "mô",
+   "lote": true
+  },
+  "sil_mu": {
+   "texto": "mú",
+   "lote": true
+  },
+  "sil_pa": {
+   "texto": "pá",
+   "lote": true
   }
  }
 }
