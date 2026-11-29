@@ -25,7 +25,11 @@ const DESTINO = join(raiz, 'assets/audio/voz');
 const REGISTRO = join(DESTINO, 'voz.json');
 const TMP = join(raiz, '.tmp-voz');
 const PAUSA = Number(process.env.PAUSA_MS || 6500); // respeita o limite de pedidos por minuto
-const LOTE = 8;
+const LOTE = 12;
+// Sopros e estalos sem voz (S, F, C) soam iguais em qualquer voz: fica o arquivo anterior.
+// L, N e J: o modelo insiste em pôr vogal; são tratados à parte (comando candidatos) e escolhidos de ouvido.
+const MANTER = new Set(['s', 'f', 'c']);
+const A_PARTE = new Set(['l', 'n', 'j']);
 
 const FEMININAS = ['Kore', 'Leda', 'Aoede', 'Zephyr', 'Callirrhoe', 'Autonoe', 'Despina', 'Erinome',
   'Laomedeia', 'Achernar', 'Gacrux', 'Pulcherrima', 'Vindemiatrix', 'Sulafat'];
@@ -275,7 +279,11 @@ if (cmd === 'modelos') {
   const falta = (lista) => lista.filter((i) => !reg.itens[i.id]);
   try {
     // ordem de prioridade: sons das letras, nomes, frases, sílabas e palavras
-    for (const i of falta(sons)) await gerarSom(i, arg, reg);
+    for (const i of falta(sons)) {
+      if (MANTER.has(i.letra)) { reg.itens[i.id] = { mantido: true }; salvarRegistro(reg); console.log('mantido', i.id); continue; }
+      if (A_PARTE.has(i.letra)) continue;
+      await gerarSom(i, arg, reg);
+    }
     for (const i of falta(frases)) await gerarUm(i, arg, ESTILO, reg);
     for (const grupo of [nomes, silabas, palavras]) {
       const f = falta(grupo);
@@ -289,6 +297,41 @@ if (cmd === 'modelos') {
   const todos = [...sons, ...frases, ...nomes, ...silabas, ...palavras];
   console.log(`gerados ${todos.filter((i) => reg.itens[i.id]).length} de ${todos.length}`);
   rmSync(TMP, { recursive: true, force: true });
+} else if (cmd === 'candidatos') {
+  // Gera opções de som para letras difíceis (padrão: l n j) em .tmp-voz/candidatos/, para escolher de ouvido.
+  // Para usar uma: copie para assets/audio/voz/som_<letra>.mp3.
+  const VARIANTES = {
+    l: [['Llllllll.', ESTILO], ['llllll, como o começo de lua, só a língua encostada nos dentes, sem dizer a vogal', 'Em português do Brasil, com voz feminina clara, faça somente este som contínuo:'], ['lá', ESTILO, 'corte']],
+    n: [['Nnnnnnnn.', ESTILO], ['nnnnnn, um zumbido pelo nariz, como o começo de nuvem, sem dizer a vogal', 'Em português do Brasil, com voz feminina clara, faça somente este som contínuo:'], ['ná', ESTILO, 'corte']],
+    j: [['Jjjjjjjj.', ESTILO], ['jjjjjj, como o começo de janela, um chiado com voz, sem dizer a vogal', 'Em português do Brasil, com voz feminina clara, faça somente este som contínuo:'], ['já', ESTILO, 'corte']],
+  };
+  const voz = resto[0] || 'Autonoe';
+  const letras = arg ? arg.split(',') : ['l', 'n', 'j'];
+  const pasta = join(TMP, 'candidatos');
+  mkdirSync(pasta, { recursive: true });
+  for (const l of letras) {
+    let n = 0;
+    for (const [texto, estilo, modo] of VARIANTES[l] || []) {
+      n++;
+      const arq = join(pasta, `som_${l}-opcao${n}.mp3`);
+      try {
+        const audio = await pedirAudio(texto, voz, estilo);
+        if (modo === 'corte') {
+          // a consoante antes da vogal, esticada 8 vezes sem mudar o tom (fica um som contínuo de ~0,5 s)
+          const silaba = join(pasta, `som_${l}-silaba.mp3`);
+          finalizar(audio, silaba, 0, null, '-60dB');
+          const v = inicioDaVogal(silaba);
+          if (!(v > 0.02)) { console.log('sem consoante clara', arq); continue; }
+          execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', silaba, '-t', String(v - 0.005),
+            '-af', 'atempo=0.5,atempo=0.5,atempo=0.5,afade=t=in:d=0.01,areverse,afade=t=in:d=0.05,areverse,loudnorm=I=-18:TP=-2',
+            '-ar', '48000', '-ac', '1', '-b:a', '64k', arq]);
+        } else {
+          finalizar(audio, arq, 0, null, '-60dB');
+        }
+        console.log('ok', arq, `(vogal ${msDeVogal(arq)} ms)`);
+      } catch (e) { console.log('falhou', arq, e.message.slice(0, 160)); }
+    }
+  }
 } else {
   console.log('Comandos: modelos | listar | amostras [vozes] | tudo <Voz> [--refazer]');
 }

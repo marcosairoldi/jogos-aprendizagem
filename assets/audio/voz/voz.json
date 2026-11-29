@@ -7,7 +7,7 @@
    "vogalMs": 990
   },
   "som_e": {
-   "texto": "\u00ca\u00ea\u00ea\u00ea\u00ea\u00ea.",
+   "texto": "Êêêêêê.",
    "vogalMs": 2540
   },
   "som_i": {
@@ -15,7 +15,7 @@
    "vogalMs": 1410
   },
   "som_o": {
-   "texto": "\u00d4\u00f4\u00f4\u00f4\u00f4\u00f4.",
+   "texto": "Ôôôôôô.",
    "vogalMs": 1450
   },
   "som_u": {
@@ -27,15 +27,15 @@
    "vogalMs": 30
   },
   "som_p": {
-   "texto": "p\u00e1",
+   "texto": "pá",
    "vogalMs": 0
   },
   "som_b": {
-   "texto": "b\u00e1",
+   "texto": "bá",
    "vogalMs": 0
   },
   "som_t": {
-   "texto": "t\u00e1",
+   "texto": "tá",
    "vogalMs": 10
   },
   "som_v": {
@@ -43,11 +43,11 @@
    "vogalMs": 0
   },
   "som_d": {
-   "texto": "d\u00e1",
+   "texto": "dá",
    "vogalMs": 0
   },
   "som_g": {
-   "texto": "g\u00e1",
+   "texto": "gá",
    "vogalMs": 0
   },
   "som_z": {
@@ -59,16 +59,16 @@
    "vogalMs": 10
   },
   "frase_escolher_guia": {
-   "texto": "Quem vai brincar com voc\u00ea hoje? A unic\u00f3rnio Lumi ou a sereia Marola? Toque na sua amiga."
+   "texto": "Quem vai brincar com você hoje? A unicórnio Lumi ou a sereia Marola? Toque na sua amiga."
   },
   "frase_guia_lumi": {
-   "texto": "Oi! Eu sou a Lumi, a unic\u00f3rnio. Vamos juntas pela trilha!"
+   "texto": "Oi! Eu sou a Lumi, a unicórnio. Vamos juntas pela trilha!"
   },
   "frase_guia_marola": {
    "texto": "Oi! Eu sou a Marola, a sereia. Vamos juntas pela trilha!"
   },
   "frase_trilha_instrucao": {
-   "texto": "Toque na parada que est\u00e1 brilhando para continuar a trilha."
+   "texto": "Toque na parada que está brilhando para continuar a trilha."
   },
   "frase_trilha_nova_letra": {
    "texto": "Olha a letra nova!"
@@ -80,7 +80,7 @@
    "texto": "Faz comigo:"
   },
   "frase_como_no_comeco": {
-   "texto": "Como no come\u00e7o de"
+   "texto": "Como no começo de"
   },
   "frase_menu_jogos": {
    "texto": "Vamos jogar!"
@@ -95,16 +95,40 @@
    "texto": "Vamos jogar!"
   },
   "frase_caca_pergunta": {
-   "texto": "Qual figura come\u00e7a com este som?"
+   "texto": "Qual figura começa com este som?"
   },
   "frase_junte_instrucao": {
-   "texto": "Escute os sons juntinhos. Toque na s\u00edlaba."
+   "texto": "Escute os sons juntinhos. Toque na sílaba."
   },
   "frase_junte_resultado": {
    "texto": "Juntando, fica assim:"
   },
   "frase_trace_instrucao": {
    "texto": "Vamos desenhar a letra! Siga os pontinhos."
+  },
+  "som_f": {
+   "mantido": true
+  },
+  "som_s": {
+   "mantido": true
+  },
+  "som_c": {
+   "mantido": true
+  },
+  "frase_trace_completo": {
+   "texto": "Que lindo!"
+  },
+  "frase_trace_escolher": {
+   "texto": "Vamos desenhar a letra! Siga os pontinhos."
+  },
+  "frase_acerto_1": {
+   "texto": "Isso mesmo!"
+  },
+  "frase_acerto_2": {
+   "texto": "Muito bem!"
+  },
+  "frase_acerto_3": {
+   "texto": "Você conseguiu!"
   }
  }
 }
