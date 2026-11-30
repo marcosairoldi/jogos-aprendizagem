@@ -10,6 +10,31 @@ env = np.convolve(env, np.ones(5) / 5, mode='same')        # suaviza 50 ms
 pico = env.max()
 fala = np.where(env > 0.05 * pico)[0]
 ini, fim = fala[0], fala[-1]                                # descarta o silêncio das pontas
+# 1º: trechos silenciosos (abaixo de 5% do pico) com 100 ms ou mais; um corte no meio de cada um, os N-1 mais longos
+trechos = []; comeco = None
+for i in range(ini, fim + 1):
+    if env[i] < 0.05 * pico:
+        if comeco is None: comeco = i
+    else:
+        if comeco is not None and i - comeco >= 10: trechos.append((i - comeco, (comeco + i) // 2))
+        comeco = None
+ordenados = sorted(trechos, reverse=True)
+def tem_fala(a, b): return b - a >= 15 and env[a:b].max() >= 0.12 * pico
+borda_a, borda_b = max(0, ini - 5), min(len(env) - 1, fim + 10)
+# guloso: das pausas mais longas para as mais curtas, só aceita um corte que deixe fala dos dois lados
+escolhidos = []
+for dur, c in ordenados:
+    if len(escolhidos) == n - 1: break
+    teste = sorted(escolhidos + [c])
+    lim = [borda_a] + teste + [borda_b]
+    if all(tem_fala(a, b) for a, b in zip(lim, lim[1:])): escolhidos = teste
+if len(escolhidos) == n - 1:
+    menor_escolhido = min(d for d, c in ordenados if c in escolhidos)
+    resto = [d for d, c in ordenados if c not in escolhidos]
+    # só confia quando as pausas escolhidas são claramente maiores que os silêncios de dentro das palavras
+    if menor_escolhido >= 30 and (not resto or menor_escolhido >= 2 * max(d for d in resto if d < menor_escolhido) if any(d < menor_escolhido for d in resto) else True):
+        print(' '.join(f'{v * 0.01:.3f}' for v in [borda_a] + escolhidos + [borda_b])); sys.exit()
+# 2º (pausas curtas): vales de menor energia
 cand = [i for i in range(ini + 15, fim - 15) if env[i] <= env[i - 1] and env[i] <= env[i + 1]]
 cand.sort(key=lambda i: env[i])
 cortes = []

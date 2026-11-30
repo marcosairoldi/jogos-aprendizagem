@@ -4,3 +4,4 @@ node_modules/
 /tmp/
 test-results/
 .tmp-voz/
+.tmp-voz-lotes/

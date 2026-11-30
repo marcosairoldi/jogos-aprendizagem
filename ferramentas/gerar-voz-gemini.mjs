@@ -189,7 +189,10 @@ async function gerarLote(itens, voz, reg) {
   if (audio) {
     const r = execFileSync('python3', [join(raiz, 'ferramentas/dividir-lote.py'), audio.pcm, audio.taxa, String(itens.length)]).toString().trim();
     if (!r.startsWith('ERRO')) cortes = r.split(' ').map(Number);
-    else console.log(`lote com ${itens.length} itens não dividiu (${r}): tenta em metades`);
+    else {
+      console.log(`lote com ${itens.length} itens não dividiu (${r}): tenta em metades`);
+      try { mkdirSync(join(TMP, '..', '.tmp-voz-lotes'), { recursive: true }); execFileSync('cp', [audio.pcm, join(TMP, '..', '.tmp-voz-lotes', `${itens[0].id}-${itens.length}-${audio.taxa}.pcm`)]); } catch (e) { /* só diagnóstico */ }
+    }
   }
   if (!cortes) {
     const meio = Math.ceil(itens.length / 2);

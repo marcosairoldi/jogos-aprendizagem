@@ -270,6 +270,514 @@
   "sil_pa": {
    "texto": "pá",
    "lote": true
+  },
+  "sil_pe": {
+   "texto": "pê",
+   "lote": true
+  },
+  "sil_pi": {
+   "texto": "pí",
+   "lote": true
+  },
+  "sil_po": {
+   "texto": "pô",
+   "lote": true
+  },
+  "sil_pu": {
+   "texto": "pú",
+   "lote": true
+  },
+  "sil_ba": {
+   "texto": "bá",
+   "lote": true
+  },
+  "sil_be": {
+   "texto": "bê",
+   "lote": true
+  },
+  "sil_bi": {
+   "texto": "bí",
+   "lote": true
+  },
+  "sil_bo": {
+   "texto": "bô",
+   "lote": true
+  },
+  "sil_bu": {
+   "texto": "bú",
+   "lote": true
+  },
+  "sil_ta": {
+   "texto": "tá",
+   "lote": true
+  },
+  "sil_te": {
+   "texto": "tê",
+   "lote": true
+  },
+  "sil_to": {
+   "texto": "tô",
+   "lote": true
+  },
+  "sil_tu": {
+   "texto": "tú",
+   "lote": true
+  },
+  "sil_fa": {
+   "texto": "fá",
+   "lote": true
+  },
+  "sil_fe": {
+   "texto": "fê",
+   "lote": true
+  },
+  "sil_fi": {
+   "texto": "fí",
+   "lote": true
+  },
+  "sil_fo": {
+   "texto": "fô",
+   "lote": true
+  },
+  "sil_fu": {
+   "texto": "fú",
+   "lote": true
+  },
+  "sil_va": {
+   "texto": "vá",
+   "lote": true
+  },
+  "sil_ve": {
+   "texto": "vê",
+   "lote": true
+  },
+  "sil_vi": {
+   "texto": "ví",
+   "lote": true
+  },
+  "sil_vo": {
+   "texto": "vô",
+   "lote": true
+  },
+  "sil_vu": {
+   "texto": "vú",
+   "lote": true
+  },
+  "sil_sa": {
+   "texto": "sá",
+   "lote": true
+  },
+  "sil_se": {
+   "texto": "sê",
+   "lote": true
+  },
+  "sil_si": {
+   "texto": "sí",
+   "lote": true
+  },
+  "sil_so": {
+   "texto": "sô",
+   "lote": true
+  },
+  "sil_su": {
+   "texto": "sú",
+   "lote": true
+  },
+  "sil_la": {
+   "texto": "lá",
+   "lote": true
+  },
+  "sil_le": {
+   "texto": "lê",
+   "lote": true
+  },
+  "sil_li": {
+   "texto": "lí",
+   "lote": true
+  },
+  "sil_lo": {
+   "texto": "lô",
+   "lote": true
+  },
+  "sil_lu": {
+   "texto": "lú",
+   "lote": true
+  },
+  "sil_na": {
+   "texto": "ná",
+   "lote": true
+  },
+  "sil_ne": {
+   "texto": "nê",
+   "lote": true
+  },
+  "sil_ni": {
+   "texto": "ní",
+   "lote": true
+  },
+  "sil_no": {
+   "texto": "nô",
+   "lote": true
+  },
+  "sil_nu": {
+   "texto": "nú",
+   "lote": true
+  },
+  "sil_da": {
+   "texto": "dá",
+   "lote": true
+  },
+  "sil_de": {
+   "texto": "dê",
+   "lote": true
+  },
+  "sil_do": {
+   "texto": "dô",
+   "lote": true
+  },
+  "sil_du": {
+   "texto": "dú",
+   "lote": true
+  },
+  "sil_ca": {
+   "texto": "cá"
+  },
+  "sil_co": {
+   "texto": "cô"
+  },
+  "sil_cu": {
+   "texto": "cú"
+  },
+  "sil_ga": {
+   "texto": "gá",
+   "lote": true
+  },
+  "sil_go": {
+   "texto": "gô",
+   "lote": true
+  },
+  "sil_gu": {
+   "texto": "gú",
+   "lote": true
+  },
+  "sil_ai": {
+   "texto": "ai",
+   "lote": true
+  },
+  "sil_au": {
+   "texto": "au",
+   "lote": true
+  },
+  "sil_ei": {
+   "texto": "ei",
+   "lote": true
+  },
+  "sil_eu": {
+   "texto": "eu",
+   "lote": true
+  },
+  "sil_oi": {
+   "texto": "oi",
+   "lote": true
+  },
+  "sil_ui": {
+   "texto": "ui",
+   "lote": true
+  },
+  "sil_ja": {
+   "texto": "já",
+   "lote": true
+  },
+  "sil_je": {
+   "texto": "jê",
+   "lote": true
+  },
+  "sil_ji": {
+   "texto": "jí",
+   "lote": true
+  },
+  "sil_jo": {
+   "texto": "jô",
+   "lote": true
+  },
+  "sil_ju": {
+   "texto": "jú",
+   "lote": true
+  },
+  "sil_za": {
+   "texto": "zá",
+   "lote": true
+  },
+  "sil_ze": {
+   "texto": "zê",
+   "lote": true
+  },
+  "sil_zi": {
+   "texto": "zí",
+   "lote": true
+  },
+  "sil_zo": {
+   "texto": "zô",
+   "lote": true
+  },
+  "sil_zu": {
+   "texto": "zú",
+   "lote": true
+  },
+  "sil_ra": {
+   "texto": "rá",
+   "lote": true
+  },
+  "sil_re": {
+   "texto": "rê",
+   "lote": true
+  },
+  "sil_ri": {
+   "texto": "rí",
+   "lote": true
+  },
+  "sil_ro": {
+   "texto": "rô",
+   "lote": true
+  },
+  "sil_ru": {
+   "texto": "rú",
+   "lote": true
+  },
+  "pal_abelha": {
+   "texto": "abelha",
+   "lote": true
+  },
+  "pal_anel": {
+   "texto": "anel",
+   "lote": true
+  },
+  "pal_aviao": {
+   "texto": "avião",
+   "lote": true
+  },
+  "pal_elefante": {
+   "texto": "elefante",
+   "lote": true
+  },
+  "pal_ervilha": {
+   "texto": "ervilha",
+   "lote": true
+  },
+  "pal_ema": {
+   "texto": "ema",
+   "lote": true
+  },
+  "pal_ilha": {
+   "texto": "ilha",
+   "lote": true
+  },
+  "pal_iglu": {
+   "texto": "iglu",
+   "lote": true
+  },
+  "pal_ioio": {
+   "texto": "iôiô"
+  },
+  "pal_ovo": {
+   "texto": "ôvo",
+   "lote": true
+  },
+  "pal_olho": {
+   "texto": "ôlho",
+   "lote": true
+  },
+  "pal_ovelha": {
+   "texto": "ovelha",
+   "lote": true
+  },
+  "pal_uva": {
+   "texto": "uva",
+   "lote": true
+  },
+  "pal_urso": {
+   "texto": "urso",
+   "lote": true
+  },
+  "pal_unicornio": {
+   "texto": "unicórnio",
+   "lote": true
+  },
+  "pal_mapa": {
+   "texto": "mapa",
+   "lote": true
+  },
+  "pal_moto": {
+   "texto": "moto",
+   "lote": true
+  },
+  "pal_mala": {
+   "texto": "mala",
+   "lote": true
+  },
+  "pal_pato": {
+   "texto": "pato",
+   "lote": true
+  },
+  "pal_pipa": {
+   "texto": "pipa",
+   "lote": true
+  },
+  "pal_pe": {
+   "texto": "pé",
+   "lote": true
+  },
+  "pal_bola": {
+   "texto": "bola",
+   "lote": true
+  },
+  "pal_bolo": {
+   "texto": "bolo",
+   "lote": true
+  },
+  "pal_bota": {
+   "texto": "bota",
+   "lote": true
+  },
+  "pal_tatu": {
+   "texto": "tatu",
+   "lote": true
+  },
+  "pal_tomate": {
+   "texto": "tomate",
+   "lote": true
+  },
+  "pal_tapete": {
+   "texto": "tapete",
+   "lote": true
+  },
+  "pal_foca": {
+   "texto": "foca",
+   "lote": true
+  },
+  "pal_fada": {
+   "texto": "fada",
+   "lote": true
+  },
+  "pal_fita": {
+   "texto": "fita",
+   "lote": true
+  },
+  "pal_vaca": {
+   "texto": "vaca",
+   "lote": true
+  },
+  "pal_vela": {
+   "texto": "vela",
+   "lote": true
+  },
+  "pal_vaso": {
+   "texto": "vaso",
+   "lote": true
+  },
+  "pal_sapo": {
+   "texto": "sapo",
+   "lote": true
+  },
+  "pal_sino": {
+   "texto": "sino",
+   "lote": true
+  },
+  "pal_suco": {
+   "texto": "suco",
+   "lote": true
+  },
+  "pal_lua": {
+   "texto": "lua",
+   "lote": true
+  },
+  "pal_lobo": {
+   "texto": "lobo",
+   "lote": true
+  },
+  "pal_lupa": {
+   "texto": "lupa",
+   "lote": true
+  },
+  "pal_navio": {
+   "texto": "navio",
+   "lote": true
+  },
+  "pal_nuvem": {
+   "texto": "nuvem",
+   "lote": true
+  },
+  "pal_nariz": {
+   "texto": "nariz",
+   "lote": true
+  },
+  "pal_dado": {
+   "texto": "dado",
+   "lote": true
+  },
+  "pal_dedo": {
+   "texto": "dedo",
+   "lote": true
+  },
+  "pal_dente": {
+   "texto": "dente",
+   "lote": true
+  },
+  "pal_copo": {
+   "texto": "copo",
+   "lote": true
+  },
+  "pal_cubo": {
+   "texto": "cubo",
+   "lote": true
+  },
+  "pal_cama": {
+   "texto": "cama",
+   "lote": true
+  },
+  "pal_gato": {
+   "texto": "gato",
+   "lote": true
+  },
+  "pal_galo": {
+   "texto": "galo",
+   "lote": true
+  },
+  "pal_gota": {
+   "texto": "gota",
+   "lote": true
+  },
+  "pal_janela": {
+   "texto": "janela",
+   "lote": true
+  },
+  "pal_jacare": {
+   "texto": "jacaré",
+   "lote": true
+  },
+  "pal_joaninha": {
+   "texto": "joaninha",
+   "lote": true
+  },
+  "pal_zebra": {
+   "texto": "zebra",
+   "lote": true
+  },
+  "pal_ziper": {
+   "texto": "zíper",
+   "lote": true
+  },
+  "pal_rato": {
+   "texto": "rato",
+   "lote": true
+  },
+  "pal_roda": {
+   "texto": "roda",
+   "lote": true
+  },
+  "pal_rosa": {
+   "texto": "rosa",
+   "lote": true
   }
  }
 }
