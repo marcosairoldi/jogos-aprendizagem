@@ -160,3 +160,4 @@ Guarda: nome, guia, letras liberadas, histórico curto por letra (`[{ jogo, ok, 
 ## 10. Casinhas dos Sons
 
 Descrição e decisões em [`docs/casinhas.md`](casinhas.md). Na legenda, o alvo (som, sílaba e palavra) fica escondido durante o jogo para a criança montar ouvindo, e não copiando o desenho das letras.
+- Voz única do app: Gemini 2.5 Pro TTS, voz Autonoe, gerada por `ferramentas/gerar-voz-gemini.mjs` (214 áudios em `assets/audio/voz/`). E e O fechados (ê, ô). S, F e C ficaram com o arquivo anterior (sopros e estalos sem voz soam iguais em qualquer voz); L, N e J escolhidos de ouvido entre opções. A gravação da adulta continua com prioridade. A saudação com o nome da criança usa a voz do aparelho.

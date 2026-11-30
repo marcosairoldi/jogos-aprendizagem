@@ -1,6 +1,6 @@
 // Service worker da Trilha dos Sons. A lista de arquivos e o nome do cache sao
 // gerados por `node ferramentas/gerar-sw.mjs`: nao edite entre os marcadores.
-const CACHE = 'trilha-sons-96c6040cfb'; // CACHE-AUTO
+const CACHE = 'trilha-sons-491c99c719'; // CACHE-AUTO
 const ARQUIVOS = [
 // <ARQUIVOS>
   "./",
