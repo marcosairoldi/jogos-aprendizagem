@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 // Nome e som da letra: a apresentação diz o NOME e depois o SOM; os jogos de ouvir e juntar só usam o SOM.
 // Uso: node tests/k-nome-som.test.mjs
 import {
@@ -155,7 +156,9 @@ try {
   ok(r3.r.cancelado === false && r3.ev.slice(0, 6).join(',') === 'agá,cá,quê,dáblio,xis,ípsilon', "'nome:h k q w x y' funcionam sem currículo", JSON.stringify(r3.ev));
   ok(r3.todas.length === 26 && r3.todas.every((c) => c === false), "'nome:' resolve para as 26 letras sem currículo");
   const falasN = (await app3.esp.bruto()).filter((x) => x.k === 'fala' && x.idvoz && x.idvoz.startsWith('nome_'));
-  ok(falasN.some((x) => x.texto === 'agá' && x.idvoz === 'nome_h'), 'sem arquivo, o nome de H sai pela voz do aparelho (agá) com id nome_h', JSON.stringify(falasN.slice(0, 3)));
+  // com o áudio gerado na voz do jogo (assets/audio/voz/nome_h.mp3) o nome toca do arquivo; sem ele, sai pela voz do aparelho
+  const temArquivoH = existsSync(new URL('../assets/audio/voz/nome_h.mp3', import.meta.url));
+  ok(temArquivoH || falasN.some((x) => x.texto === 'agá' && x.idvoz === 'nome_h'), 'o nome de H toca do arquivo da voz do jogo ou, sem arquivo, pela voz do aparelho (agá)', JSON.stringify(falasN.slice(0, 3)));
 
   // ---------------------------------------------------------------- gravar
   console.log('\n# Gravar minha voz: grupo "Nomes das letras"');
