@@ -35,9 +35,9 @@ O jogo ensina o **nome** da letra e, logo depois, o **som** dela, sempre separad
 | arquivo | letra | como fazer o som |
 |---|---|---|
 | `som_a.mp3` | A | boca bem aberta, língua baixa, o som 'á' de 'abelha'. (som /a/) |
-| `som_e.mp3` | E | boca aberta e sorriso leve, o som 'é' aberto, como em 'é' de 'é você?'. Sem dizer o nome de outra letra. (som /ɛ/) |
+| `som_e.mp3` | E | som fechado 'ê', como no começo de 'elefante'; sorriso leve, língua um pouco alta. Não é o 'é' aberto. (som /e/) |
 | `som_i.mp3` | I | sorriso largo, lábios esticados, som curto e agudo 'i' de 'ilha'. (som /i/) |
-| `som_o.mp3` | O | lábios bem redondos e abertos, o som 'ó' aberto, como em 'ó, que lindo!'. (som /ɔ/) |
+| `som_o.mp3` | O | lábios em 'o' redondo, som fechado 'ô', como no começo de 'ovo'. Não é o 'ó' aberto. (som /o/) |
 | `som_u.mp3` | U | lábios bem fechadinhos e para frente, como um beijinho: 'u' de 'uva'. (som /u/) |
 | `som_m.mp3` | M | lábios fechados, som 'mmmm' saindo pelo nariz, contínuo, sem dizer 'mê'. (som /m/) |
 | `som_p.mp3` | P | lábios fechados e um sopro rápido, só 'p', sem voz e sem vogal depois (não é 'pê'). Mão na frente da boca sente o ar. (som /p/) |

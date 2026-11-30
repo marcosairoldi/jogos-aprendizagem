@@ -7,7 +7,7 @@
    "vogalMs": 990
   },
   "som_e": {
-   "texto": "Êêêêêê.",
+   "texto": "\u00ca\u00ea\u00ea\u00ea\u00ea\u00ea.",
    "vogalMs": 2540
   },
   "som_i": {
@@ -15,7 +15,7 @@
    "vogalMs": 1410
   },
   "som_o": {
-   "texto": "Ôôôôôô.",
+   "texto": "\u00d4\u00f4\u00f4\u00f4\u00f4\u00f4.",
    "vogalMs": 1450
   },
   "som_u": {
@@ -27,15 +27,15 @@
    "vogalMs": 30
   },
   "som_p": {
-   "texto": "pá",
+   "texto": "p\u00e1",
    "vogalMs": 0
   },
   "som_b": {
-   "texto": "bá",
+   "texto": "b\u00e1",
    "vogalMs": 0
   },
   "som_t": {
-   "texto": "tá",
+   "texto": "t\u00e1",
    "vogalMs": 10
   },
   "som_v": {
@@ -43,11 +43,11 @@
    "vogalMs": 0
   },
   "som_d": {
-   "texto": "dá",
+   "texto": "d\u00e1",
    "vogalMs": 0
   },
   "som_g": {
-   "texto": "gá",
+   "texto": "g\u00e1",
    "vogalMs": 0
   },
   "som_z": {
@@ -59,16 +59,16 @@
    "vogalMs": 10
   },
   "frase_escolher_guia": {
-   "texto": "Quem vai brincar com você hoje? A unicórnio Lumi ou a sereia Marola? Toque na sua amiga."
+   "texto": "Quem vai brincar com voc\u00ea hoje? A unic\u00f3rnio Lumi ou a sereia Marola? Toque na sua amiga."
   },
   "frase_guia_lumi": {
-   "texto": "Oi! Eu sou a Lumi, a unicórnio. Vamos juntas pela trilha!"
+   "texto": "Oi! Eu sou a Lumi, a unic\u00f3rnio. Vamos juntas pela trilha!"
   },
   "frase_guia_marola": {
    "texto": "Oi! Eu sou a Marola, a sereia. Vamos juntas pela trilha!"
   },
   "frase_trilha_instrucao": {
-   "texto": "Toque na parada que está brilhando para continuar a trilha."
+   "texto": "Toque na parada que est\u00e1 brilhando para continuar a trilha."
   },
   "frase_trilha_nova_letra": {
    "texto": "Olha a letra nova!"
@@ -80,7 +80,7 @@
    "texto": "Faz comigo:"
   },
   "frase_como_no_comeco": {
-   "texto": "Como no começo de"
+   "texto": "Como no come\u00e7o de"
   },
   "frase_menu_jogos": {
    "texto": "Vamos jogar!"
@@ -95,10 +95,10 @@
    "texto": "Vamos jogar!"
   },
   "frase_caca_pergunta": {
-   "texto": "Qual figura começa com este som?"
+   "texto": "Qual figura come\u00e7a com este som?"
   },
   "frase_junte_instrucao": {
-   "texto": "Escute os sons juntinhos. Toque na sílaba."
+   "texto": "Escute os sons juntinhos. Toque na s\u00edlaba."
   },
   "frase_junte_resultado": {
    "texto": "Juntando, fica assim:"
@@ -128,7 +128,7 @@
    "texto": "Muito bem!"
   },
   "frase_acerto_3": {
-   "texto": "Você conseguiu!"
+   "texto": "Voc\u00ea conseguiu!"
   },
   "frase_acerto_4": {
    "texto": "Que lindo!"
@@ -137,28 +137,28 @@
    "texto": "Quase! Escute de novo e tente outra vez."
   },
   "frase_rodada_fim": {
-   "texto": "Parabéns!"
+   "texto": "Parab\u00e9ns!"
   },
   "frase_recompensa_estrela": {
-   "texto": "Parabéns!"
+   "texto": "Parab\u00e9ns!"
   },
   "frase_recompensa_concha": {
-   "texto": "Parabéns!"
+   "texto": "Parab\u00e9ns!"
   },
   "frase_recompensa_chifre": {
-   "texto": "Parabéns!"
+   "texto": "Parab\u00e9ns!"
   },
   "frase_letra_dominada": {
-   "texto": "Você conseguiu!"
+   "texto": "Voc\u00ea conseguiu!"
   },
   "frase_colecao": {
-   "texto": "Olha tudo o que você juntou!"
+   "texto": "Olha tudo o que voc\u00ea juntou!"
   },
   "frase_despedida": {
-   "texto": "Tchau tchau! Você brincou muito bem hoje. Até amanhã!"
+   "texto": "Tchau tchau! Voc\u00ea brincou muito bem hoje. At\u00e9 amanh\u00e3!"
   },
   "frase_ouca_nome_som": {
-   "texto": "Ouça o nome e o som da letra."
+   "texto": "Ou\u00e7a o nome e o som da letra."
   },
   "frase_casinhas_instrucao": {
    "texto": "Arraste as letras para as casinhas e escute o som que elas fazem juntas."
@@ -170,16 +170,16 @@
    "texto": "Monte a palavra:"
   },
   "nome_a": {
-   "texto": "á"
+   "texto": "\u00e1"
   },
   "nome_e": {
-   "texto": "é"
+   "texto": "\u00e9"
   },
   "nome_i": {
    "texto": "i"
   },
   "nome_o": {
-   "texto": "ó"
+   "texto": "\u00f3"
   },
   "nome_u": {
    "texto": "u"
@@ -188,19 +188,19 @@
    "texto": "eme"
   },
   "nome_p": {
-   "texto": "pê"
+   "texto": "p\u00ea"
   },
   "nome_b": {
-   "texto": "bê"
+   "texto": "b\u00ea"
   },
   "nome_t": {
-   "texto": "tê"
+   "texto": "t\u00ea"
   },
   "nome_f": {
    "texto": "efe"
   },
   "nome_v": {
-   "texto": "vê"
+   "texto": "v\u00ea"
   },
   "nome_s": {
    "texto": "esse"
@@ -212,252 +212,252 @@
    "texto": "ene"
   },
   "nome_d": {
-   "texto": "dê"
+   "texto": "d\u00ea"
   },
   "nome_c": {
-   "texto": "cê"
+   "texto": "c\u00ea"
   },
   "nome_g": {
-   "texto": "gê"
+   "texto": "g\u00ea"
   },
   "nome_j": {
    "texto": "jota"
   },
   "nome_z": {
-   "texto": "zê"
+   "texto": "z\u00ea"
   },
   "nome_r": {
    "texto": "erre"
   },
   "nome_h": {
-   "texto": "agá"
+   "texto": "ag\u00e1"
   },
   "nome_q": {
-   "texto": "quê"
+   "texto": "qu\u00ea"
   },
   "nome_w": {
-   "texto": "dáblio"
+   "texto": "d\u00e1blio"
   },
   "nome_x": {
    "texto": "xis"
   },
   "nome_y": {
-   "texto": "ípsilon"
+   "texto": "\u00edpsilon"
   },
   "nome_k": {
-   "texto": "cá"
+   "texto": "c\u00e1"
   },
   "sil_ma": {
-   "texto": "má",
+   "texto": "m\u00e1",
    "lote": true
   },
   "sil_me": {
-   "texto": "mê",
+   "texto": "m\u00ea",
    "lote": true
   },
   "sil_mi": {
-   "texto": "mí",
+   "texto": "m\u00ed",
    "lote": true
   },
   "sil_mo": {
-   "texto": "mô",
+   "texto": "m\u00f4",
    "lote": true
   },
   "sil_mu": {
-   "texto": "mú",
+   "texto": "m\u00fa",
    "lote": true
   },
   "sil_pa": {
-   "texto": "pá",
+   "texto": "p\u00e1",
    "lote": true
   },
   "sil_pe": {
-   "texto": "pê",
+   "texto": "p\u00ea",
    "lote": true
   },
   "sil_pi": {
-   "texto": "pí",
+   "texto": "p\u00ed",
    "lote": true
   },
   "sil_po": {
-   "texto": "pô",
+   "texto": "p\u00f4",
    "lote": true
   },
   "sil_pu": {
-   "texto": "pú",
+   "texto": "p\u00fa",
    "lote": true
   },
   "sil_ba": {
-   "texto": "bá",
+   "texto": "b\u00e1",
    "lote": true
   },
   "sil_be": {
-   "texto": "bê",
+   "texto": "b\u00ea",
    "lote": true
   },
   "sil_bi": {
-   "texto": "bí",
+   "texto": "b\u00ed",
    "lote": true
   },
   "sil_bo": {
-   "texto": "bô",
+   "texto": "b\u00f4",
    "lote": true
   },
   "sil_bu": {
-   "texto": "bú",
+   "texto": "b\u00fa",
    "lote": true
   },
   "sil_ta": {
-   "texto": "tá",
+   "texto": "t\u00e1",
    "lote": true
   },
   "sil_te": {
-   "texto": "tê",
+   "texto": "t\u00ea",
    "lote": true
   },
   "sil_to": {
-   "texto": "tô",
+   "texto": "t\u00f4",
    "lote": true
   },
   "sil_tu": {
-   "texto": "tú",
+   "texto": "t\u00fa",
    "lote": true
   },
   "sil_fa": {
-   "texto": "fá",
+   "texto": "f\u00e1",
    "lote": true
   },
   "sil_fe": {
-   "texto": "fê",
+   "texto": "f\u00ea",
    "lote": true
   },
   "sil_fi": {
-   "texto": "fí",
+   "texto": "f\u00ed",
    "lote": true
   },
   "sil_fo": {
-   "texto": "fô",
+   "texto": "f\u00f4",
    "lote": true
   },
   "sil_fu": {
-   "texto": "fú",
+   "texto": "f\u00fa",
    "lote": true
   },
   "sil_va": {
-   "texto": "vá",
+   "texto": "v\u00e1",
    "lote": true
   },
   "sil_ve": {
-   "texto": "vê",
+   "texto": "v\u00ea",
    "lote": true
   },
   "sil_vi": {
-   "texto": "ví",
+   "texto": "v\u00ed",
    "lote": true
   },
   "sil_vo": {
-   "texto": "vô",
+   "texto": "v\u00f4",
    "lote": true
   },
   "sil_vu": {
-   "texto": "vú",
+   "texto": "v\u00fa",
    "lote": true
   },
   "sil_sa": {
-   "texto": "sá",
+   "texto": "s\u00e1",
    "lote": true
   },
   "sil_se": {
-   "texto": "sê",
+   "texto": "s\u00ea",
    "lote": true
   },
   "sil_si": {
-   "texto": "sí",
+   "texto": "s\u00ed",
    "lote": true
   },
   "sil_so": {
-   "texto": "sô",
+   "texto": "s\u00f4",
    "lote": true
   },
   "sil_su": {
-   "texto": "sú",
+   "texto": "s\u00fa",
    "lote": true
   },
   "sil_la": {
-   "texto": "lá",
+   "texto": "l\u00e1",
    "lote": true
   },
   "sil_le": {
-   "texto": "lê",
+   "texto": "l\u00ea",
    "lote": true
   },
   "sil_li": {
-   "texto": "lí",
+   "texto": "l\u00ed",
    "lote": true
   },
   "sil_lo": {
-   "texto": "lô",
+   "texto": "l\u00f4",
    "lote": true
   },
   "sil_lu": {
-   "texto": "lú",
+   "texto": "l\u00fa",
    "lote": true
   },
   "sil_na": {
-   "texto": "ná",
+   "texto": "n\u00e1",
    "lote": true
   },
   "sil_ne": {
-   "texto": "nê",
+   "texto": "n\u00ea",
    "lote": true
   },
   "sil_ni": {
-   "texto": "ní",
+   "texto": "n\u00ed",
    "lote": true
   },
   "sil_no": {
-   "texto": "nô",
+   "texto": "n\u00f4",
    "lote": true
   },
   "sil_nu": {
-   "texto": "nú",
+   "texto": "n\u00fa",
    "lote": true
   },
   "sil_da": {
-   "texto": "dá",
+   "texto": "d\u00e1",
    "lote": true
   },
   "sil_de": {
-   "texto": "dê",
+   "texto": "d\u00ea",
    "lote": true
   },
   "sil_do": {
-   "texto": "dô",
+   "texto": "d\u00f4",
    "lote": true
   },
   "sil_du": {
-   "texto": "dú",
+   "texto": "d\u00fa",
    "lote": true
   },
   "sil_ca": {
-   "texto": "cá"
+   "texto": "c\u00e1"
   },
   "sil_co": {
-   "texto": "cô"
+   "texto": "c\u00f4"
   },
   "sil_cu": {
-   "texto": "cú"
+   "texto": "c\u00fa"
   },
   "sil_ga": {
-   "texto": "gá",
+   "texto": "g\u00e1",
    "lote": true
   },
   "sil_go": {
-   "texto": "gô",
+   "texto": "g\u00f4",
    "lote": true
   },
   "sil_gu": {
-   "texto": "gú",
+   "texto": "g\u00fa",
    "lote": true
   },
   "sil_ai": {
@@ -485,63 +485,63 @@
    "lote": true
   },
   "sil_ja": {
-   "texto": "já",
+   "texto": "j\u00e1",
    "lote": true
   },
   "sil_je": {
-   "texto": "jê",
+   "texto": "j\u00ea",
    "lote": true
   },
   "sil_ji": {
-   "texto": "jí",
+   "texto": "j\u00ed",
    "lote": true
   },
   "sil_jo": {
-   "texto": "jô",
+   "texto": "j\u00f4",
    "lote": true
   },
   "sil_ju": {
-   "texto": "jú",
+   "texto": "j\u00fa",
    "lote": true
   },
   "sil_za": {
-   "texto": "zá",
+   "texto": "z\u00e1",
    "lote": true
   },
   "sil_ze": {
-   "texto": "zê",
+   "texto": "z\u00ea",
    "lote": true
   },
   "sil_zi": {
-   "texto": "zí",
+   "texto": "z\u00ed",
    "lote": true
   },
   "sil_zo": {
-   "texto": "zô",
+   "texto": "z\u00f4",
    "lote": true
   },
   "sil_zu": {
-   "texto": "zú",
+   "texto": "z\u00fa",
    "lote": true
   },
   "sil_ra": {
-   "texto": "rá",
+   "texto": "r\u00e1",
    "lote": true
   },
   "sil_re": {
-   "texto": "rê",
+   "texto": "r\u00ea",
    "lote": true
   },
   "sil_ri": {
-   "texto": "rí",
+   "texto": "r\u00ed",
    "lote": true
   },
   "sil_ro": {
-   "texto": "rô",
+   "texto": "r\u00f4",
    "lote": true
   },
   "sil_ru": {
-   "texto": "rú",
+   "texto": "r\u00fa",
    "lote": true
   },
   "pal_abelha": {
@@ -553,7 +553,7 @@
    "lote": true
   },
   "pal_aviao": {
-   "texto": "avião",
+   "texto": "avi\u00e3o",
    "lote": true
   },
   "pal_elefante": {
@@ -577,14 +577,14 @@
    "lote": true
   },
   "pal_ioio": {
-   "texto": "iôiô"
+   "texto": "i\u00f4i\u00f4"
   },
   "pal_ovo": {
-   "texto": "ôvo",
+   "texto": "\u00f4vo",
    "lote": true
   },
   "pal_olho": {
-   "texto": "ôlho",
+   "texto": "\u00f4lho",
    "lote": true
   },
   "pal_ovelha": {
@@ -600,7 +600,7 @@
    "lote": true
   },
   "pal_unicornio": {
-   "texto": "unicórnio",
+   "texto": "unic\u00f3rnio",
    "lote": true
   },
   "pal_mapa": {
@@ -624,7 +624,7 @@
    "lote": true
   },
   "pal_pe": {
-   "texto": "pé",
+   "texto": "p\u00e9",
    "lote": true
   },
   "pal_bola": {
@@ -752,7 +752,7 @@
    "lote": true
   },
   "pal_jacare": {
-   "texto": "jacaré",
+   "texto": "jacar\u00e9",
    "lote": true
   },
   "pal_joaninha": {
@@ -764,7 +764,7 @@
    "lote": true
   },
   "pal_ziper": {
-   "texto": "zíper",
+   "texto": "z\u00edper",
    "lote": true
   },
   "pal_rato": {
@@ -778,6 +778,12 @@
   "pal_rosa": {
    "texto": "rosa",
    "lote": true
+  },
+  "som_n": {
+   "escolhido": "opcao1 (aprovado de ouvido)"
+  },
+  "som_j": {
+   "escolhido": "opcao1 (aprovado de ouvido)"
   }
  }
 }
